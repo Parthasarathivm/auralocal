@@ -1,6 +1,5 @@
 # AuraLocal — Hyper-Local Problem Solver
 
-Built for the vibe2ship hackathon, "Community Hero" track.
 
 AuraLocal lets citizens report hyper-local civic issues (waste, roads, water,
 electricity, safety, stray animals), get an instant suggested next step, and
